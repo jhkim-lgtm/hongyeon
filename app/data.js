@@ -4,8 +4,8 @@
  * hour: 태어난 시각 지지 index (0=자시 … 11=해시, null=모름)
  */
 window.HY_ME = {
-  name: '김준형', gender: 'M', birth: '1990.02.20', hour: 6,
-  region: '서울', insta: '@bk', job: '미디어 CEO', photo: ''
+  name: '홍길동', gender: 'M', birth: '1990.01.01', hour: 12,
+  region: '서울', insta: '@sample', job: '샘플 프로필', photo: ''
 };
 
 window.HY_PROFILES = [
